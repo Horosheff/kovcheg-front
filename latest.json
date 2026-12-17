@@ -1,8 +1,8 @@
 {
-  "version": "1.9.97",
+  "version": "1.9.98",
   "url": "http://79.174.94.153/KovchegVPN.exe",
-  "sha256": "af604f8a7911473e4fe61596c28ed036574bccd993b21809cf533fd3396901a9",
-  "size": 71266854,
-  "notes": "Telegram-прокси телефона на Москве, порт 2087.",
-  "sig": "MEUCIBgvrVF3ub8ZaAcrddRa0s8k0cY/ezdPF1VplHqCXpNhAiEAktrRD4FqUO69wHrc9bb6ueqxhQSimzBPFBfKvpBHjpM="
+  "sha256": "2595ae39e910539dbafb9179851ddd4799040f79a68f30904cd9f26f59da4ffb",
+  "size": 71265318,
+  "notes": "Весь YouTube через VPN.",
+  "sig": "MEYCIQCawpq9D8UPhdFWuUpOAdVorRMyXmTozlCU4JTSQMSmOwIhAJNdlOk0IzZS57s2CiVAabibDD4cEtPRmEaDoyc9ul0y"
 }
